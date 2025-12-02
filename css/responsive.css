@@ -6,42 +6,28 @@
   main {
     padding: 2rem 3rem;
   }
-}
-
-/* Compare il testo "(Dolce Tradizionale)"*/
-
-.recipe-origin {
-  display: none;
-}
-
-@media screen and (min-width: 768px) {
   .recipe-origin {
     display: inline;
   }
-}
-
-/* La grandezza del titolo diventa più grande"*/
-
-@media screen and (min-width: 768px) {
   h2 {
     font-size: 1.8rem;
   }
-}
-
-/* compare il banner pubblicitario */
-
-.ads {
-  display: none;
-}
-
-@media screen and (min-width: 768px) {
+  .ads {
+    display: none;
+  }
   .ads {
     display: block;
   }
+  #topbar {
+    justify-content: flex-start;
+  }
+  .social-networks button {
+    flex-basis: 30%;
+  }
 }
 
-@media (min-width: 768px) {
-  header {
-    justify-content: flex-start;
+@media screen and (min-width: 992px) {
+  .recipe-name {
+    font-size: 2.5rem;
   }
 }
