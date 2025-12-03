@@ -1,17 +1,39 @@
-/* Soluzione qui */
+/* Modalità Large Mobile (576px) */
 
-/* Il padding del contenuto principale della pagina aumenta*/
+@media screen and (min-width: 576px) {
+  .presentation img {
+    float: left;
+    margin: 10px;
+    margin-left: 0;
+  }
+
+  .social-networks button {
+    flex-basis: 20%;
+  }
+}
+
+/* Modalità Tablet (sopra i 768px) */
 
 @media screen and (min-width: 768px) {
   main {
-    padding: 2rem 3rem;
+    padding: 50px;
   }
   .recipe-origin {
     display: inline;
   }
-  h2 {
-    font-size: 1.8rem;
+  .recipe-title {
+    font-size: 21px;
   }
+
+  .quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .quick-notes li {
+    flex-basis: calc(100% / 3);
+  }
+
   .ads {
     display: none;
   }
@@ -24,10 +46,33 @@
   .social-networks button {
     flex-basis: 30%;
   }
+
+  .presentation img {
+    float: left;
+    margin: 10px;
+    margin-left: 0;
+  }
 }
+
+/* Modalità Desktop(sopra i 992px) */
 
 @media screen and (min-width: 992px) {
   .recipe-name {
     font-size: 2.5rem;
+  }
+
+  .quick-notes ul {
+    display: block;
+  }
+
+  .social-networks .label {
+    display: inline;
+  }
+
+  footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
   }
 }
